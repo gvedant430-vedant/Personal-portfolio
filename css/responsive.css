@@ -1384,3 +1384,158 @@
     }
 
 }
+
+/* ========================================
+   RESPONSIVE SERVICES SECTION
+======================================== */
+
+
+/* LAPTOP */
+
+@media (max-width: 1200px) {
+
+    .services-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .services-grid {
+        gap: var(--space-5);
+    }
+
+    .service-card {
+        padding: var(--space-5);
+    }
+
+    .service-icon {
+        width: 52px;
+        height: 52px;
+    }
+
+    .services-cta {
+        padding: var(--space-8);
+    }
+
+}
+
+
+/* SMALL TABLET */
+
+@media (max-width: 768px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+
+        max-width: 600px;
+        margin-inline: auto;
+    }
+
+    .service-title {
+        font-size: var(--fs-xl);
+    }
+
+    .services-grid >
+    .reveal.reveal-pending {
+        transition-delay: 0ms;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .services-grid {
+        gap: var(--space-4);
+    }
+
+    .service-card {
+        padding: var(--space-5);
+    }
+
+    .service-card-header {
+        margin-bottom: var(--space-4);
+    }
+
+    .service-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .service-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .service-title {
+        font-size: var(--fs-lg);
+    }
+
+    .services-note {
+        padding: var(--space-4);
+    }
+
+    .services-cta {
+        margin-top: var(--space-8);
+
+        padding:
+            var(--space-8)
+            var(--space-5);
+    }
+
+    .services-cta-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .services-cta-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .services-cta-actions .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 375px) {
+
+    .services-eyebrow {
+        font-size: var(--fs-xs);
+    }
+
+    .service-card {
+        padding: var(--space-4);
+    }
+
+    .service-status {
+        padding: 4px 8px;
+    }
+
+    .service-technologies {
+        gap: var(--space-1);
+    }
+
+    .service-technologies .badge {
+        padding: 5px 8px;
+    }
+
+    .services-cta {
+        padding:
+            var(--space-6)
+            var(--space-4);
+    }
+
+}
