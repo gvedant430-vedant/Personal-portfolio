@@ -990,3 +990,101 @@
     }
 
 }
+
+/* ========================================
+   CONTACT SECTION ANIMATIONS
+======================================== */
+
+
+/* STAGGERED SCROLL REVEAL */
+
+.contact-grid >
+.reveal.reveal-pending:nth-child(2) {
+
+    transition-delay: 150ms;
+
+}
+
+
+/* LOADING SPINNER */
+
+@keyframes contactSpin {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+
+/* KEYBOARD FOCUS VISIBILITY */
+
+.contact .reveal:focus-within {
+
+    opacity: 1;
+
+    translate: 0 0;
+
+    transition-delay: 0ms;
+
+}
+
+
+/* FORM TRANSITIONS */
+
+.contact-form-wrapper.reveal-pending.is-visible {
+
+    transition:
+        opacity 650ms ease,
+        translate 650ms ease,
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact .reveal,
+    .contact .reveal.reveal-pending,
+    .contact-card,
+    .contact-card-icon,
+    .contact-card-link span,
+    .contact-form-wrapper,
+    .contact-spinner {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+
+    .contact .reveal {
+
+        opacity: 1;
+
+        translate: 0 0;
+
+    }
+
+
+    .contact-card:hover,
+    .contact-card:hover .contact-card-icon,
+    .contact-card-link:hover span {
+
+        transform: none;
+
+    }
+
+}
