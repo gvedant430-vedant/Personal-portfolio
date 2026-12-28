@@ -1268,3 +1268,119 @@
     }
 
 }
+
+
+/* ========================================
+   RESPONSIVE CERTIFICATIONS SECTION
+======================================== */
+
+
+/* LAPTOP */
+
+@media (max-width: 1024px) {
+
+    .certifications-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .certifications-grid {
+        gap: var(--space-4);
+    }
+
+    .certificate-content {
+        padding: var(--space-5);
+    }
+
+    .certificate-title {
+        font-size: var(--fs-lg);
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-content {
+        padding: var(--space-5);
+    }
+
+    .certificate-thumbnail span,
+    .certificate-thumbnail i {
+        font-size: 2rem;
+    }
+
+    .certificate-future {
+        margin-top: var(--space-8);
+        padding: var(--space-5);
+    }
+
+    .certificate-future h3 {
+        font-size: var(--fs-xl);
+    }
+
+    .certificate-modal {
+        width: calc(100% - 1.5rem);
+    }
+
+    .certificate-modal-header {
+        padding: var(--space-4);
+    }
+
+    .certificate-modal-header h2 {
+        font-size: var(--fs-lg);
+    }
+
+    .certificate-modal-body {
+        padding: var(--space-4);
+    }
+
+    .certificate-details {
+        grid-template-columns:
+            85px minmax(0, 1fr);
+
+        gap: var(--space-3);
+    }
+
+    .certificate-modal-preview {
+        font-size: var(--fs-lg);
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 375px) {
+
+    .certificate-eyebrow {
+        font-size: var(--fs-xs);
+    }
+
+    .certificate-content {
+        padding: var(--space-4);
+    }
+
+    .certificate-details {
+        grid-template-columns: 1fr;
+        gap: var(--space-2);
+    }
+
+    .certificate-details dd {
+        margin-bottom: var(--space-3);
+    }
+
+}

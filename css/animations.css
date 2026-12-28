@@ -715,3 +715,85 @@
     }
 
 }
+
+
+
+/* ========================================
+   CERTIFICATION ANIMATIONS
+======================================== */
+
+
+/* STAGGERED SCROLL REVEAL */
+
+.certifications-grid >
+.reveal.reveal-pending:nth-child(3n + 2) {
+    transition-delay: 100ms;
+}
+
+
+.certifications-grid >
+.reveal.reveal-pending:nth-child(3n + 3) {
+    transition-delay: 200ms;
+}
+
+
+/* MODAL OPENING ANIMATION */
+
+@keyframes certificateModalIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+.certificate-modal[open] {
+    animation:
+        certificateModalIn
+        250ms ease-out both;
+}
+
+
+/* KEYBOARD FOCUS */
+
+.certifications .reveal:focus-within {
+    opacity: 1;
+    translate: 0 0;
+    transition-delay: 0ms;
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .certificate-card,
+    .certificate-thumbnail span,
+    .certificate-thumbnail i,
+    .certificate-modal[open] {
+
+        animation: none !important;
+        transition: none !important;
+
+    }
+
+    .certificate-card:hover,
+
+    .certificate-card:hover
+    .certificate-thumbnail span,
+
+    .certificate-card:hover
+    .certificate-thumbnail i {
+
+        transform: none;
+
+    }
+
+}
