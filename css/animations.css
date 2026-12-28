@@ -615,3 +615,103 @@
     }
 
 }
+
+
+/* ========================================
+   EXPERIENCE SECTION ANIMATIONS
+======================================== */
+
+
+/* STAGGERED TIMELINE REVEAL */
+
+.experience-timeline >
+.reveal.reveal-pending:nth-child(2) {
+    transition-delay: 100ms;
+}
+
+.experience-timeline >
+.reveal.reveal-pending:nth-child(3) {
+    transition-delay: 200ms;
+}
+
+.experience-timeline >
+.reveal.reveal-pending:nth-child(4) {
+    transition-delay: 300ms;
+}
+
+
+/* STAGGERED MILESTONE REVEAL */
+
+.experience-milestones-grid >
+.reveal.reveal-pending:nth-child(3n + 2) {
+    transition-delay: 100ms;
+}
+
+.experience-milestones-grid >
+.reveal.reveal-pending:nth-child(3n + 3) {
+    transition-delay: 200ms;
+}
+
+
+/* INTERNSHIP MARKER PULSE */
+
+@keyframes experienceMarkerPulse {
+
+    0%,
+    100% {
+        box-shadow:
+            0 0 0 0 rgba(34, 197, 94, 0.25);
+    }
+
+    50% {
+        box-shadow:
+            0 0 0 8px rgba(34, 197, 94, 0);
+    }
+
+}
+
+
+.experience-item.is-visible
+.experience-marker-completed {
+
+    animation:
+        experienceMarkerPulse
+        2s ease-in-out 2;
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.experience .reveal:focus-within {
+    opacity: 1;
+    translate: 0 0;
+    transition-delay: 0ms;
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .experience-marker,
+    .experience-card,
+    .experience-milestone-card,
+    .experience-milestone-icon,
+    .experience-tech .badge {
+
+        animation: none !important;
+        transition: none !important;
+
+    }
+
+    .experience-card:hover,
+    .experience-item:hover .experience-marker,
+    .experience-milestone-card:hover,
+    .experience-milestone-card:hover
+    .experience-milestone-icon {
+
+        transform: none;
+
+    }
+
+}
