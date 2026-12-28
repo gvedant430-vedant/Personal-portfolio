@@ -29,7 +29,7 @@
                 "within the System Engineering team " +
                 "at OneXtel Limited.",
 
-            image: "assets/images/certificates/assets/images/certificates/Screenshot 2026-12-28 235249.png"
+            image: "assets/images/certificates/onextel-internship.png"
 
         },
 
@@ -50,8 +50,7 @@
                 "Completed an introductory online " +
                 "course in Java programming.",
 
-            image:"assets/images/certificates/assets/images/certificates/Screenshot 2026-12-28 235354.png"
-
+          image: "assets/images/certificates/java-programming.png"
         },
 
 
@@ -71,7 +70,7 @@
                 "Completed a beginner-level " +
                 "course in Generative AI.",
 
-            image: "assets/images/certificates/assets/images/certificates/Screenshot 2026-12-28 235413.png"
+            image: "assets/images/certificates/generative-ai.png"
 
         },
 
@@ -93,8 +92,7 @@
                 "the importance of data, business " +
                 "applications and ethical considerations.",
 
-            image: "assets/images/certificates/assets/images/certificates/Screenshot 2026-12-28 235337.png"
-
+            image: "assets/images/certificates/hp-ai-beginners.png"
         },
 
 
