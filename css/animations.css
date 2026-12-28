@@ -1196,3 +1196,87 @@
     }
 
 }
+
+
+/* ========================================
+   NAVIGATION ANIMATIONS
+======================================== */
+
+@keyframes navigationMenuIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(-8px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* MOBILE MENU OPEN ANIMATION */
+
+@media (max-width: 900px) {
+
+    .header.nav-ready .nav.is-open {
+
+        animation:
+
+            navigationMenuIn
+
+            220ms
+
+            ease-out
+
+            both;
+
+    }
+
+}
+
+
+/* ========================================
+   REDUCED MOTION SUPPORT
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto !important;
+
+    }
+
+
+    .header,
+
+    .logo,
+
+    .nav,
+
+    .nav-link,
+
+    .nav-link::after,
+
+    .menu-toggle,
+
+    .menu-line,
+
+    .scroll-progress-bar {
+
+        transition: none !important;
+
+        animation: none !important;
+
+    }
+
+}
