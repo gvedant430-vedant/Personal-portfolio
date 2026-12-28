@@ -504,3 +504,114 @@
     }
 
 }
+
+
+
+
+/* ========================================
+   PROJECT SECTION ANIMATIONS
+======================================== */
+
+
+/* Staggered Project Reveal */
+
+.projects-grid > .reveal:nth-child(2) {
+    transition-delay: 100ms;
+}
+
+
+.projects-grid > .reveal:nth-child(3) {
+    transition-delay: 200ms;
+}
+
+
+/* ========================================
+   PROJECT DIALOG ANIMATION
+======================================== */
+
+@keyframes projectDialogEnter {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(16px)
+            scale(0.98);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+.project-dialog[open] {
+
+    animation:
+        projectDialogEnter
+        250ms ease-out both;
+
+}
+
+
+/* Backdrop Animation */
+
+@keyframes projectBackdropEnter {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+.project-dialog[open]::backdrop {
+
+    animation:
+        projectBackdropEnter
+        250ms ease-out both;
+
+}
+
+
+/* ========================================
+   PROJECT REDUCED MOTION SUPPORT
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .project-card,
+    .project-image,
+    .filter-btn,
+    .dialog-close-btn,
+    .project-dialog,
+    .project-dialog::backdrop {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+
+    .project-card:hover,
+    .project-card:hover .project-image {
+
+        transform: none;
+
+    }
+
+}

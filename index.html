@@ -2506,226 +2506,797 @@
              06. PROJECTS SECTION
         ================================== -->
 
-        <section id="projects"
-                 class="projects section"
-                 aria-labelledby="projects-title">
 
-            <div class="container">
+<!-- =====================================
+     PROFESSIONAL PROJECTS SECTION
+====================================== -->
 
-                <header class="section-header">
+<section id="projects"
+         class="projects section"
+         aria-labelledby="projects-title">
 
-                    <h2 id="projects-title"
-                        class="section-title">
+    <!-- Decorative Background -->
 
-                        Featured Projects
+    <div class="projects-background"
+         aria-hidden="true"></div>
 
-                    </h2>
+    <div class="container">
 
-                    <hr class="section-divider">
+        <!-- Section Heading -->
 
-                    <p class="section-subtitle">
-                        Explore my practical development projects.
+        <div class="section-header reveal">
+
+            <span class="projects-eyebrow">
+                My Development Work
+            </span>
+
+            <h2 id="projects-title"
+                class="section-title">
+
+                Featured
+                <span class="text-gradient">
+                    Projects
+                </span>
+
+            </h2>
+
+            <hr class="section-divider">
+
+            <p class="section-subtitle">
+
+                Explore my practical projects,
+                development journey and
+                future application ideas.
+
+            </p>
+
+        </div>
+
+
+        <!-- =================================
+             PROJECT CATEGORY FILTERS
+        ================================== -->
+
+        <div class="project-filters reveal"
+             role="group"
+             aria-label="Filter projects by category">
+
+            <button type="button"
+                    class="btn filter-btn active"
+                    data-filter="all"
+                    aria-pressed="true"
+                    disabled>
+
+                All Projects
+
+            </button>
+
+            <button type="button"
+                    class="btn filter-btn"
+                    data-filter="frontend"
+                    aria-pressed="false"
+                    disabled>
+
+                Frontend
+
+            </button>
+
+            <button type="button"
+                    class="btn filter-btn"
+                    data-filter="fullstack"
+                    aria-pressed="false"
+                    disabled>
+
+                Full Stack
+
+            </button>
+
+            <button type="button"
+                    class="btn filter-btn"
+                    data-filter="automation"
+                    aria-pressed="false"
+                    disabled>
+
+                Automation
+
+            </button>
+
+        </div>
+
+
+        <!-- Accessible Project Count -->
+
+        <p id="project-count"
+           class="project-count"
+           role="status"
+           aria-live="polite">
+
+            Showing 3 projects
+
+        </p>
+
+
+        <!-- =================================
+             PROJECTS GRID
+        ================================== -->
+
+        <div class="projects-grid grid grid-3"
+             id="projects-grid">
+
+
+            <!-- =============================
+                 PROJECT 01: PERSONAL PORTFOLIO
+            ============================== -->
+
+            <article class="card project-card reveal"
+                     data-category="frontend"
+                     data-project-id="portfolio">
+
+                <div class="project-media">
+
+                    <div class="project-thumbnail-fallback"
+                         aria-hidden="true">
+
+                        <svg width="56"
+                             height="56"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <rect x="2" y="3"
+                                  width="20"
+                                  height="18"
+                                  rx="2"/>
+
+                            <path d="M2 8h20M8 8v13"/>
+
+                        </svg>
+
+                        <span>Personal Portfolio</span>
+
+                    </div>
+
+                    <img class="project-image"
+                         data-src="assets/images/projects/personal-portfolio.webp"
+                         alt="Screenshot of Vedant's personal developer portfolio"
+                         width="1280"
+                         height="720"
+                         loading="lazy"
+                         decoding="async"
+                         hidden>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <div class="project-meta">
+
+                        <span class="project-category">
+                            Frontend
+                        </span>
+
+                        <span class="project-status
+                                     project-in-progress">
+
+                            In Progress
+
+                        </span>
+
+                    </div>
+
+
+                    <h3 class="project-title">
+
+                        Personal Portfolio
+
+                    </h3>
+
+
+                    <p class="project-description">
+
+                        A responsive personal developer
+                        portfolio showcasing my technical
+                        skills, education, projects and
+                        software development journey.
+
                     </p>
 
-                </header>
 
-                <!-- Project Filters -->
-                <div class="project-filters"
-                     role="group"
-                     aria-label="Filter projects">
+                    <ul class="project-tech"
+                        aria-label="Project technologies">
 
-                    <button type="button"
-                            class="btn btn-primary filter-btn"
-                            data-filter="all"
-                            aria-pressed="true"
-                            disabled>
+                        <li class="badge">
 
-                        All
+                            <i class="devicon-html5-plain colored"
+                               aria-hidden="true"></i>
 
-                    </button>
+                            HTML5
 
-                    <button type="button"
-                            class="btn btn-outline filter-btn"
-                            data-filter="frontend"
-                            aria-pressed="false"
-                            disabled>
+                        </li>
 
-                        Frontend
+                        <li class="badge">
 
-                    </button>
+                            <i class="devicon-css3-plain colored"
+                               aria-hidden="true"></i>
 
-                    <button type="button"
-                            class="btn btn-outline filter-btn"
-                            data-filter="fullstack"
-                            aria-pressed="false"
-                            disabled>
+                            CSS3
 
-                        Full Stack
+                        </li>
 
-                    </button>
+                        <li class="badge">
 
-                    <button type="button"
-                            class="btn btn-outline filter-btn"
-                            data-filter="automation"
-                            aria-pressed="false"
-                            disabled>
+                            <i class="devicon-javascript-plain colored"
+                               aria-hidden="true"></i>
 
-                        Automation
+                            JavaScript
 
-                    </button>
+                        </li>
+
+                    </ul>
+
+
+                    <div class="project-actions">
+
+                        <button type="button"
+                                class="btn btn-primary
+                                       project-details-btn"
+                                data-project="portfolio"
+                                aria-haspopup="dialog"
+                                aria-controls="project-dialog"
+                                disabled>
+
+                            View Details
+
+                        </button>
+
+
+                        <a href="https://github.com/gvedant430-vedant/Personal-portfolio"
+                           class="btn btn-outline
+                                  project-github-btn"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="View Personal Portfolio source code on GitHub">
+
+                            <i class="devicon-github-original"
+                               aria-hidden="true"></i>
+
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+
+                    <p class="project-link-note">
+
+                        Live demo not published yet.
+
+                    </p>
 
                 </div>
 
-                <div class="projects-grid grid grid-3 mt-8">
+            </article>
 
 
-                    <!-- Project 1 -->
-                    <article class="card project-card"
-                             data-category="frontend">
+            <!-- =============================
+                 PROJECT 02: INSTAGRAM CLONE
+            ============================== -->
 
-                        <div class="project-image-placeholder"
-                             aria-hidden="true">
+            <article class="card project-card reveal"
+                     data-category="frontend"
+                     data-project-id="instagram">
 
-                            Portfolio Preview
+                <div class="project-media">
 
-                        </div>
+                    <div class="project-thumbnail-fallback
+                                thumbnail-instagram"
+                         aria-hidden="true">
 
-                        <div class="project-content">
+                        <svg width="56"
+                             height="56"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
 
-                            <span class="badge">
-                                In Progress
-                            </span>
+                            <rect x="2" y="2"
+                                  width="20"
+                                  height="20"
+                                  rx="5"/>
 
-                            <h3 class="card-title mt-4">
-                                Personal Portfolio
-                            </h3>
+                            <circle cx="12"
+                                    cy="12"
+                                    r="4"/>
 
-                            <p class="card-description">
+                            <circle cx="18"
+                                    cy="6"
+                                    r="0.8"/>
 
-                                A responsive developer portfolio
-                                featuring projects, technical
-                                skills and professional information.
+                        </svg>
 
-                            </p>
+                        <span>Instagram Clone</span>
 
-                            <ul class="project-tech">
+                    </div>
 
-                                <li class="badge">HTML</li>
-                                <li class="badge">CSS</li>
-                                <li class="badge">JavaScript</li>
-
-                            </ul>
-
-                            <div class="project-links mt-4">
-
-                                <a
-                                    href="https://github.com/gvedant430-vedant/Personal-portfolio"
-                                    class="btn btn-outline"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
-
-                                    Source Code
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- Project 2 -->
-                    <article class="card project-card"
-                             data-category="frontend">
-
-                        <div class="project-image-placeholder"
-                             aria-hidden="true">
-
-                            Instagram Clone Preview
-
-                        </div>
-
-                        <div class="project-content">
-
-                            <span class="badge">
-                                In Progress
-                            </span>
-
-                            <h3 class="card-title mt-4">
-                                Instagram Clone
-                            </h3>
-
-                            <p class="card-description">
-
-                                A frontend social media interface
-                                inspired by Instagram, built as
-                                a React learning project.
-
-                            </p>
-
-                            <ul class="project-tech">
-
-                                <li class="badge">React</li>
-                                <li class="badge">CSS</li>
-                                <li class="badge">JavaScript</li>
-
-                            </ul>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- Project 3 -->
-                    <article class="card project-card"
-                             data-category="fullstack">
-
-                        <div class="project-image-placeholder"
-                             aria-hidden="true">
-
-                            Restaurant System Concept
-
-                        </div>
-
-                        <div class="project-content">
-
-                            <span class="badge">
-                                Planned Project
-                            </span>
-
-                            <h3 class="card-title mt-4">
-
-                                Restaurant QR System
-
-                            </h3>
-
-                            <p class="card-description">
-
-                                A planned digital restaurant
-                                system with QR-based menus
-                                and order management.
-
-                            </p>
-
-                            <ul class="project-tech">
-
-                                <li class="badge">Java</li>
-                                <li class="badge">SQL</li>
-                                <li class="badge">Spring Boot</li>
-
-                            </ul>
-
-                        </div>
-
-                    </article>
+                    <img class="project-image"
+                         data-src="assets/images/projects/instagram-clone.webp"
+                         alt="Screenshot of the Instagram-inspired frontend project"
+                         width="1280"
+                         height="720"
+                         loading="lazy"
+                         decoding="async"
+                         hidden>
 
                 </div>
 
-            </div>
 
-        </section>
+                <div class="project-content">
 
+                    <div class="project-meta">
+
+                        <span class="project-category">
+                            Frontend
+                        </span>
+
+                        <span class="project-status
+                                     project-in-progress">
+
+                            In Progress
+
+                        </span>
+
+                    </div>
+
+
+                    <h3 class="project-title">
+
+                        Instagram Clone
+
+                    </h3>
+
+
+                    <p class="project-description">
+
+                        A React-based frontend project
+                        inspired by Instagram's interface,
+                        focusing on reusable components,
+                        navigation and responsive layouts.
+
+                    </p>
+
+
+                    <ul class="project-tech"
+                        aria-label="Project technologies">
+
+                        <li class="badge">
+
+                            <i class="devicon-react-original colored"
+                               aria-hidden="true"></i>
+
+                            React
+
+                        </li>
+
+                        <li class="badge">
+                            Vite
+                        </li>
+
+                        <li class="badge">
+
+                            <i class="devicon-css3-plain colored"
+                               aria-hidden="true"></i>
+
+                            CSS3
+
+                        </li>
+
+                    </ul>
+
+
+                    <div class="project-actions">
+
+                        <button type="button"
+                                class="btn btn-primary
+                                       project-details-btn"
+                                data-project="instagram"
+                                aria-haspopup="dialog"
+                                aria-controls="project-dialog"
+                                disabled>
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+
+                    <p class="project-link-note">
+
+                        Repository and demo links
+                        will be added when confirmed.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =============================
+                 PROJECT 03: RESTAURANT QR SYSTEM
+            ============================== -->
+
+            <article class="card project-card reveal"
+                     data-category="fullstack"
+                     data-project-id="restaurant">
+
+                <div class="project-media">
+
+                    <div class="project-thumbnail-fallback
+                                thumbnail-restaurant"
+                         aria-hidden="true">
+
+                        <svg width="56"
+                             height="56"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <rect x="3" y="3"
+                                  width="7"
+                                  height="7"
+                                  rx="1"/>
+
+                            <rect x="14" y="3"
+                                  width="7"
+                                  height="7"
+                                  rx="1"/>
+
+                            <rect x="3" y="14"
+                                  width="7"
+                                  height="7"
+                                  rx="1"/>
+
+                            <path d="M14 14h3v3h-3z
+                                     M20 14v3
+                                     M14 20h3
+                                     M20 20h1"/>
+
+                        </svg>
+
+                        <span>Restaurant QR System</span>
+
+                        <small>Project Concept</small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <div class="project-meta">
+
+                        <span class="project-category">
+                            Full Stack
+                        </span>
+
+                        <span class="project-status
+                                     project-planned">
+
+                            Planned
+
+                        </span>
+
+                    </div>
+
+
+                    <h3 class="project-title">
+
+                        Restaurant QR System
+
+                    </h3>
+
+
+                    <p class="project-description">
+
+                        A planned full stack application
+                        designed to provide QR-based
+                        digital menus, restaurant menu
+                        management and order management.
+
+                    </p>
+
+
+                    <ul class="project-tech"
+                        aria-label="Proposed project technologies">
+
+                        <li class="badge">
+
+                            <i class="devicon-java-plain colored"
+                               aria-hidden="true"></i>
+
+                            Java
+
+                        </li>
+
+                        <li class="badge">
+
+                            <i class="devicon-spring-plain colored"
+                               aria-hidden="true"></i>
+
+                            Spring Boot
+
+                        </li>
+
+                        <li class="badge">
+                            SQL
+                        </li>
+
+                    </ul>
+
+
+                    <div class="project-actions">
+
+                        <button type="button"
+                                class="btn btn-primary
+                                       project-details-btn"
+                                data-project="restaurant"
+                                aria-haspopup="dialog"
+                                aria-controls="project-dialog"
+                                disabled>
+
+                            View Concept
+
+                        </button>
+
+                    </div>
+
+
+                    <p class="project-link-note">
+
+                        Proposed technology stack.
+                        Development not started.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- =================================
+             EMPTY FILTER STATE
+        ================================== -->
+
+        <div id="projects-empty"
+             class="projects-empty"
+             hidden>
+
+            <svg width="52"
+                 height="52"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 aria-hidden="true">
+
+                <path d="M3 7V5a2 2 0 0 1 2-2h4
+                         l2 3h8a2 2 0 0 1 2 2v11
+                         a2 2 0 0 1-2 2H5
+                         a2 2 0 0 1-2-2Z"/>
+
+            </svg>
+
+            <h3>No Projects Available</h3>
+
+            <p>
+                Projects in this category
+                will be added in the future.
+            </p>
+
+            <button type="button"
+                    id="reset-project-filter"
+                    class="btn btn-outline">
+
+                View All Projects
+
+            </button>
+
+        </div>
+
+
+        <!-- =================================
+             PROJECT SECTION FOOTNOTE
+        ================================== -->
+
+        <div class="projects-footer reveal">
+
+            <p>
+                More projects will be added as I
+                continue learning and developing
+                practical software solutions.
+            </p>
+
+            <a href="https://github.com/gvedant430-vedant"
+               class="btn btn-outline"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i class="devicon-github-original"
+                   aria-hidden="true"></i>
+
+                Explore My GitHub
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     ACCESSIBLE PROJECT DETAILS DIALOG
+====================================== -->
+
+<dialog id="project-dialog"
+        class="project-dialog"
+        aria-labelledby="dialog-project-title"
+        aria-describedby="dialog-project-description">
+
+    <div class="project-dialog-inner">
+
+        <!-- Close Button -->
+
+        <button type="button"
+                id="close-project-dialog"
+                class="dialog-close-btn"
+                aria-label="Close project details"
+                autofocus>
+
+            <svg width="24"
+                 height="24"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2"
+                 stroke-linecap="round"
+                 aria-hidden="true">
+
+                <path d="m6 6 12 12M18 6 6 18"/>
+
+            </svg>
+
+        </button>
+
+
+        <!-- Modal Heading -->
+
+        <div class="dialog-project-header">
+
+            <p id="dialog-project-category"
+               class="project-category"></p>
+
+            <h2 id="dialog-project-title"
+                class="dialog-project-title">
+
+                Project Details
+
+            </h2>
+
+            <span id="dialog-project-status"
+                  class="project-status"></span>
+
+        </div>
+
+
+        <!-- Project Overview -->
+
+        <div class="dialog-section">
+
+            <h3>Project Overview</h3>
+
+            <p id="dialog-project-description"></p>
+
+        </div>
+
+
+        <!-- Project Features -->
+
+        <div class="dialog-section">
+
+            <h3 id="dialog-features-title">
+                Project Scope
+            </h3>
+
+            <ul id="dialog-project-features"
+                class="dialog-feature-list"></ul>
+
+        </div>
+
+
+        <!-- Technology Stack -->
+
+        <div class="dialog-section">
+
+            <h3 id="dialog-tech-title">
+                Technology Stack
+            </h3>
+
+            <ul id="dialog-project-tech"
+                class="project-tech"></ul>
+
+        </div>
+
+
+        <!-- Project Learning Objectives -->
+
+        <div class="dialog-section">
+
+            <h3>Learning Objectives</h3>
+
+            <p id="dialog-project-learning"></p>
+
+        </div>
+
+
+        <!-- Project Links -->
+
+        <div class="dialog-project-actions">
+
+            <a id="dialog-github-link"
+               class="btn btn-outline"
+               target="_blank"
+               rel="noopener noreferrer"
+               hidden>
+
+                <i class="devicon-github-original"
+                   aria-hidden="true"></i>
+
+                View Source Code
+
+            </a>
+
+
+            <a id="dialog-demo-link"
+               class="btn btn-primary"
+               target="_blank"
+               rel="noopener noreferrer"
+               hidden>
+
+                Live Demo
+
+            </a>
+
+
+            <button type="button"
+                    id="dialog-close-footer"
+                    class="btn btn-outline">
+
+                Close Details
+
+            </button>
+
+        </div>
+
+    </div>
+
+</dialog>
 
         <!-- =================================
              07. CERTIFICATIONS SECTION

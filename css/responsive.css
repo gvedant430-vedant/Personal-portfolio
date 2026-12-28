@@ -898,3 +898,273 @@
     }
 
 }
+
+
+/* ========================================
+   RESPONSIVE PROJECTS SECTION
+======================================== */
+
+
+/* Laptop */
+
+@media (max-width: 1200px) {
+
+    .projects-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .projects-grid {
+
+        gap: var(--space-4);
+
+    }
+
+
+    .project-content {
+
+        padding: var(--space-5);
+
+    }
+
+
+    .project-dialog-inner {
+
+        padding: var(--space-6);
+
+    }
+
+}
+
+
+/* Small Tablet */
+
+@media (max-width: 768px) {
+
+    .projects-grid {
+
+        grid-template-columns: 1fr;
+
+        max-width: 580px;
+
+        margin-inline: auto;
+
+    }
+
+
+    .project-filters {
+
+        gap: var(--space-2);
+
+    }
+
+
+    .filter-btn {
+
+        padding: var(--space-2)
+                 var(--space-4);
+
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .project-filters {
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+
+    .filter-btn {
+
+        width: 100%;
+
+        font-size: var(--fs-xs);
+
+    }
+
+
+    .project-content {
+
+        padding: var(--space-5);
+
+    }
+
+
+    .project-title {
+
+        font-size: var(--fs-lg);
+
+    }
+
+
+    .project-thumbnail-fallback svg {
+
+        width: 44px;
+
+        height: 44px;
+
+    }
+
+
+    .project-thumbnail-fallback span {
+
+        font-size: var(--fs-base);
+
+    }
+
+
+    .project-actions {
+
+        flex-direction: column;
+
+    }
+
+
+    .project-actions .btn {
+
+        width: 100%;
+
+    }
+
+
+    .projects-footer {
+
+        margin-top: var(--space-8);
+
+    }
+
+
+    .projects-footer .btn {
+
+        width: 100%;
+
+        max-width: 320px;
+
+    }
+
+
+    /* Mobile Project Dialog */
+
+    .project-dialog {
+
+        width: calc(100% - 1rem);
+
+        max-height: calc(100vh - 1rem);
+
+        max-height: calc(100dvh - 1rem);
+
+        border-radius: var(--radius-xl);
+
+    }
+
+
+    .project-dialog-inner {
+
+        padding: var(--space-5);
+
+    }
+
+
+    .dialog-close-btn {
+
+        top: var(--space-3);
+
+        right: var(--space-3);
+
+    }
+
+
+    .dialog-project-header {
+
+        padding-right: 48px;
+
+    }
+
+
+    .dialog-section p {
+
+        font-size: var(--fs-sm);
+
+    }
+
+
+    .dialog-project-actions {
+
+        flex-direction: column;
+
+    }
+
+
+    .dialog-project-actions .btn {
+
+        width: 100%;
+
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 375px) {
+
+    .project-content {
+
+        padding: var(--space-4);
+
+    }
+
+
+    .project-meta {
+
+        align-items: flex-start;
+
+    }
+
+
+    .project-status {
+
+        font-size: 0.65rem;
+
+    }
+
+
+    .projects-eyebrow {
+
+        font-size: var(--fs-xs);
+
+    }
+
+
+    .project-dialog-inner {
+
+        padding: var(--space-4);
+
+    }
+
+
+    .dialog-project-title {
+
+        font-size: var(--fs-xl);
+
+    }
+
+}
