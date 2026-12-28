@@ -213,3 +213,190 @@
     startAnimation();
 
 })();
+/*IIFE KE CLOSING*/
+
+
+
+/* ========================================
+   REUSABLE SCROLL REVEAL ANIMATION
+======================================== */
+
+(() => {
+
+    "use strict";
+
+
+    /* Select Reveal Elements */
+
+    const revealElements =
+        document.querySelectorAll(".reveal");
+
+
+    /* Validate Elements */
+
+    if (revealElements.length === 0) {
+        return;
+    }
+
+
+    /* Check Reduced Motion Preference */
+
+    const motionQuery = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    );
+
+
+    /* Store Observer Instance */
+
+    let observer = null;
+
+
+    /* ====================================
+       SHOW ALL ELEMENTS
+    ==================================== */
+
+    function showAllElements() {
+
+        if (observer) {
+
+            observer.disconnect();
+
+            observer = null;
+
+        }
+
+
+        revealElements.forEach((element) => {
+
+            element.classList.remove(
+                "reveal-pending"
+            );
+
+            element.classList.add(
+                "is-visible"
+            );
+
+        });
+
+    }
+
+
+    /* ====================================
+       INITIALIZE SCROLL REVEAL
+    ==================================== */
+
+    function initializeScrollReveal() {
+
+        if (observer) {
+
+            observer.disconnect();
+
+            observer = null;
+
+        }
+
+
+        /* Accessibility and Browser Support */
+
+        if (
+            motionQuery.matches ||
+            !("IntersectionObserver" in window)
+        ) {
+
+            showAllElements();
+
+            return;
+
+        }
+
+
+        /* Observer Configuration */
+
+        const observerOptions = {
+
+            root: null,
+
+            rootMargin: "0px",
+
+            threshold: 0.1
+
+        };
+
+
+        /* Create Intersection Observer */
+
+        observer = new IntersectionObserver(
+
+            (entries, currentObserver) => {
+
+                entries.forEach((entry) => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add(
+                            "is-visible"
+                        );
+
+
+                        /* Animate Only Once */
+
+                        currentObserver.unobserve(
+                            entry.target
+                        );
+
+                    }
+
+                });
+
+            },
+
+            observerOptions
+
+        );
+
+
+        /* Observe Each Element */
+
+        revealElements.forEach((element) => {
+
+            if (
+                element.classList.contains(
+                    "is-visible"
+                )
+            ) {
+                return;
+            }
+
+
+            element.classList.add(
+                "reveal-pending"
+            );
+
+
+            observer.observe(element);
+
+        });
+
+    }
+
+
+    /* ====================================
+       ACCESSIBILITY PREFERENCE CHANGES
+    ==================================== */
+
+    motionQuery.addEventListener(
+
+        "change",
+
+        initializeScrollReveal
+
+    );
+
+
+    /* ====================================
+       INITIALIZE ANIMATIONS
+    ==================================== */
+
+    initializeScrollReveal();
+
+})();

@@ -540,86 +540,520 @@
              02. ABOUT SECTION
         ================================== -->
 
-        <section id="about"
-                 class="about section"
-                 aria-labelledby="about-title">
+<!-- =====================================
+     02. ABOUT ME SECTION
+====================================== -->
 
-            <div class="container">
+<section id="about"
+         class="about section"
+         aria-labelledby="about-title">
 
-                <header class="section-header">
+    <!-- Decorative Background -->
 
-                    <h2 id="about-title"
-                        class="section-title">
+    <div class="about-background"
+         aria-hidden="true"></div>
 
-                        About Me
 
-                    </h2>
+    <div class="container">
 
-                    <hr class="section-divider">
+        <!-- Section Heading -->
 
-                    <p class="section-subtitle">
-                        Get to know my development journey.
-                    </p>
+        <div class="section-header reveal">
 
-                </header>
+            <span class="about-eyebrow">
+                Get to Know Me
+            </span>
 
-                <div class="about-content grid grid-2">
+            <h2 id="about-title"
+                class="section-title">
 
-                    <article class="card about-intro">
+                About
+                <span class="text-gradient">Me</span>
 
-                        <h3 class="card-title">
-                            Who I Am
-                        </h3>
+            </h2>
 
-                        <p>
+            <hr class="section-divider">
 
-                            I am an aspiring software developer
-                            currently learning Java Full Stack
-                            Development.
+            <p class="section-subtitle">
 
-                        </p>
+                My journey, interests and career
+                aspirations as a software developer.
 
-                        <p class="mt-4">
+            </p>
 
-                            I enjoy creating responsive websites,
-                            solving programming problems and
-                            improving my technical skills through
-                            practical projects.
+        </div>
 
-                        </p>
 
-                    </article>
+        <!-- =================================
+             PERSONAL INTRODUCTION
+        ================================== -->
 
-                    <article class="card about-goals">
+        <div class="about-content grid grid-2">
 
-                        <h3 class="card-title">
-                            Career Objectives
-                        </h3>
+            <!-- Who I Am -->
 
-                        <p>
+            <article class="card about-card
+                            about-intro reveal">
 
-                            My goal is to become a skilled
-                            full stack developer and build
-                            reliable, user-friendly applications.
+                <div class="about-icon"
+                     aria-hidden="true">
 
-                        </p>
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         width="28"
+                         height="28"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
 
-                        <p class="mt-4">
+                        <circle cx="12" cy="8" r="4"/>
 
-                            I am also interested in artificial
-                            intelligence, APIs and business
-                            automation.
+                        <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
 
-                        </p>
+                    </svg>
 
-                    </article>
+                </div>
+
+
+                <h3 class="card-title">
+                    Who I Am
+                </h3>
+
+                <p class="card-description">
+
+                    Hello! I'm
+                    <strong class="about-highlight">
+                        Vedant
+                    </strong>,
+
+                    an aspiring Java Full Stack Developer
+                    passionate about building modern,
+                    responsive and user-friendly
+                    web applications.
+
+                </p>
+
+                <p class="card-description">
+
+                    I am currently developing my skills
+                    in frontend development, Java programming,
+                    database management and software
+                    development through structured learning
+                    and practical projects.
+
+                </p>
+
+                <p class="card-description">
+
+                    I enjoy solving programming problems,
+                    exploring new technologies and turning
+                    ideas into functional digital solutions.
+
+                </p>
+
+            </article>
+
+
+            <!-- Career Objectives -->
+
+            <article class="card about-card
+                            about-goals reveal">
+
+                <div class="about-icon
+                            about-icon-secondary"
+                     aria-hidden="true">
+
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         width="28"
+                         height="28"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <circle cx="12" cy="12" r="10"/>
+
+                        <circle cx="12" cy="12" r="6"/>
+
+                        <circle cx="12" cy="12" r="2"/>
+
+                    </svg>
+
+                </div>
+
+
+                <h3 class="card-title">
+                    Career Objectives
+                </h3>
+
+                <p class="card-description">
+
+                    My goal is to become a skilled
+
+                    <strong class="about-highlight">
+                        Java Full Stack Developer
+                    </strong>
+
+                    capable of developing reliable,
+                    scalable and maintainable applications.
+
+                </p>
+
+                <p class="card-description">
+
+                    I also aim to explore artificial
+                    intelligence, API integrations and
+                    business automation to create
+                    intelligent software solutions.
+
+                </p>
+
+
+                <ul class="about-goal-list">
+
+                    <li>
+                        Master full stack development
+                    </li>
+
+                    <li>
+                        Build real-world projects
+                    </li>
+
+                    <li>
+                        Explore AI and automation
+                    </li>
+
+                    <li>
+                        Gain practical industry experience
+                    </li>
+
+                </ul>
+
+            </article>
+
+        </div>
+
+
+        <!-- =================================
+             DEVELOPMENT JOURNEY
+        ================================== -->
+
+        <article class="card about-journey reveal">
+
+            <div class="about-icon"
+                 aria-hidden="true">
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     width="28"
+                     height="28"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="m8 6-6 6 6 6"/>
+
+                    <path d="m16 6 6 6-6 6"/>
+
+                    <path d="m14 4-4 16"/>
+
+                </svg>
+
+            </div>
+
+
+            <div class="about-journey-content">
+
+                <h3 class="card-title">
+                    My Development Journey
+                </h3>
+
+                <p class="card-description">
+
+                    My development journey focuses on
+                    building a strong foundation in
+                    programming, web technologies and
+                    databases before progressing towards
+                    advanced full stack applications.
+
+                    I believe in learning through
+                    hands-on practice, continuous
+                    improvement and real-world
+                    problem-solving.
+
+                </p>
+
+                <div class="about-tags">
+
+                    <span class="badge">Problem Solving</span>
+
+                    <span class="badge">Continuous Learning</span>
+
+                    <span class="badge">Project Development</span>
+
+                    <span class="badge">Clean Code</span>
 
                 </div>
 
             </div>
 
-        </section>
+        </article>
 
+
+        <!-- =================================
+             DEVELOPMENT INTERESTS
+        ================================== -->
+
+        <div class="about-interests">
+
+            <div class="about-interests-header reveal">
+
+                <h3 class="about-subtitle">
+
+                    My Development
+                    <span class="text-gradient">
+                        Interests
+                    </span>
+
+                </h3>
+
+                <p class="section-subtitle">
+
+                    Technologies and areas I am
+                    learning and exploring.
+
+                </p>
+
+            </div>
+
+
+            <div class="about-interest-grid grid grid-4">
+
+                <!-- Frontend Development -->
+
+                <article class="card interest-card reveal">
+
+                    <div class="about-icon"
+                         aria-hidden="true">
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             width="26"
+                             height="26"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <rect x="2" y="3"
+                                  width="20" height="14"
+                                  rx="2"/>
+
+                            <path d="M8 21h8"/>
+
+                            <path d="M12 17v4"/>
+
+                        </svg>
+
+                    </div>
+
+                    <h4 class="interest-title">
+                        Frontend Development
+                    </h4>
+
+                    <p class="interest-description">
+
+                        Building responsive and accessible
+                        interfaces using HTML, CSS,
+                        JavaScript and React.
+
+                    </p>
+
+                </article>
+
+
+                <!-- Backend Development -->
+
+                <article class="card interest-card reveal">
+
+                    <div class="about-icon"
+                         aria-hidden="true">
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             width="26"
+                             height="26"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <rect x="2" y="2"
+                                  width="20" height="8"
+                                  rx="2"/>
+
+                            <rect x="2" y="14"
+                                  width="20" height="8"
+                                  rx="2"/>
+
+                            <path d="M6 6h.01"/>
+
+                            <path d="M6 18h.01"/>
+
+                        </svg>
+
+                    </div>
+
+                    <h4 class="interest-title">
+                        Backend Development
+                    </h4>
+
+                    <p class="interest-description">
+
+                        Learning Java and object-oriented
+                        programming, with plans to explore
+                        Spring Boot and REST APIs.
+
+                    </p>
+
+                </article>
+
+
+                <!-- Database Management -->
+
+                <article class="card interest-card reveal">
+
+                    <div class="about-icon"
+                         aria-hidden="true">
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             width="26"
+                             height="26"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <ellipse cx="12" cy="5"
+                                     rx="9" ry="3"/>
+
+                            <path d="M3 5v14
+                                     a9 3 0 0 0 18 0V5"/>
+
+                            <path d="M3 12
+                                     a9 3 0 0 0 18 0"/>
+
+                        </svg>
+
+                    </div>
+
+                    <h4 class="interest-title">
+                        Database Management
+                    </h4>
+
+                    <p class="interest-description">
+
+                        Developing SQL skills and
+                        understanding relational databases,
+                        queries and data management.
+
+                    </p>
+
+                </article>
+
+
+                <!-- AI and Automation -->
+
+                <article class="card interest-card reveal">
+
+                    <div class="about-icon"
+                         aria-hidden="true">
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             width="26"
+                             height="26"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <rect x="3" y="3"
+                                  width="7" height="7"
+                                  rx="1"/>
+
+                            <rect x="14" y="14"
+                                  width="7" height="7"
+                                  rx="1"/>
+
+                            <path d="M10 6.5h4
+                                     a3.5 3.5 0 0 1 3.5 3.5v4"/>
+
+                            <path d="M6.5 10v7.5H14"/>
+
+                        </svg>
+
+                    </div>
+
+                    <h4 class="interest-title">
+                        AI &amp; Automation
+                    </h4>
+
+                    <p class="interest-description">
+
+                        Interested in AI integrations,
+                        intelligent applications and
+                        business workflow automation
+                        using tools like n8n.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             ABOUT ACTION BUTTONS
+        ================================== -->
+
+        <div class="about-actions reveal">
+
+            <a href="#skills"
+               class="btn btn-primary">
+
+                Explore My Skills
+
+                <span aria-hidden="true">→</span>
+
+            </a>
+
+
+            <a href="#projects"
+               class="btn btn-outline">
+
+                View Projects
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
 
         <!-- =================================
              03. EDUCATION SECTION

@@ -234,3 +234,104 @@
     }
 
 }
+
+
+/* ========================================
+   REUSABLE SCROLL REVEAL ANIMATIONS
+======================================== */
+
+
+/* Default State:
+   Content remains visible without JavaScript */
+
+.reveal {
+    opacity: 1;
+
+    translate: 0 0;
+}
+
+
+/* Hidden Animation State */
+
+.reveal.reveal-pending {
+    opacity: 0;
+
+    translate: 0 30px;
+
+    transition:
+        opacity 0.65s ease,
+        translate 0.65s ease;
+}
+
+
+/* Visible Animation State */
+
+.reveal.reveal-pending.is-visible {
+    opacity: 1;
+
+    translate: 0 0;
+}
+
+
+/* ========================================
+   ABOUT STAGGERED ANIMATIONS
+======================================== */
+
+.about-content > .reveal:nth-child(2) {
+    transition-delay: 100ms;
+}
+
+
+.about-interest-grid > .reveal:nth-child(2) {
+    transition-delay: 100ms;
+}
+
+
+.about-interest-grid > .reveal:nth-child(3) {
+    transition-delay: 200ms;
+}
+
+
+.about-interest-grid > .reveal:nth-child(4) {
+    transition-delay: 300ms;
+}
+
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reveal,
+    .reveal.reveal-pending,
+    .reveal.reveal-pending.is-visible {
+
+        opacity: 1;
+
+        translate: 0 0;
+
+        transition: none !important;
+    }
+
+
+    .about-card,
+    .about-journey,
+    .interest-card,
+    .about-icon {
+
+        transition: none !important;
+    }
+
+
+    .about-card:hover,
+    .about-journey:hover,
+    .interest-card:hover,
+    .about-card:hover .about-icon,
+    .about-journey:hover .about-icon,
+    .interest-card:hover .about-icon {
+
+        transform: none;
+    }
+
+}

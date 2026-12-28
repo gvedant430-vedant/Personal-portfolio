@@ -375,3 +375,135 @@
     }
 
 }
+
+
+/* ========================================
+   RESPONSIVE ABOUT ME SECTION
+======================================== */
+
+
+/* Laptop */
+
+@media (max-width: 1024px) {
+
+    .about-interest-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .about-card {
+        padding: var(--space-6);
+    }
+
+
+    .about-journey {
+        padding: var(--space-6);
+    }
+
+}
+
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+
+    .about-interests {
+        margin-top: var(--space-12);
+    }
+
+
+    .about-interest-grid {
+        gap: var(--space-4);
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .about-card,
+    .about-journey,
+    .interest-card {
+
+        padding: var(--space-5);
+    }
+
+
+    .about-card .card-title,
+    .about-journey .card-title {
+
+        font-size: var(--fs-xl);
+    }
+
+
+    .about-journey {
+        flex-direction: column;
+
+        gap: var(--space-4);
+    }
+
+
+    .about-interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .about-icon {
+        width: 50px;
+        height: 50px;
+
+        margin-bottom: var(--space-4);
+    }
+
+
+    .about-interests {
+        margin-top: var(--space-10);
+    }
+
+
+    .about-actions {
+        flex-direction: column;
+
+        margin-top: var(--space-8);
+    }
+
+
+    .about-actions .btn {
+        width: 100%;
+
+        max-width: 320px;
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 375px) {
+
+    .about-card,
+    .about-journey,
+    .interest-card {
+
+        padding: var(--space-4);
+    }
+
+
+    .about-eyebrow {
+        font-size: var(--fs-xs);
+    }
+
+
+    .about-tags .badge {
+        font-size: var(--fs-xs);
+    }
+
+}
