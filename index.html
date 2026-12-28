@@ -1,26 +1,46 @@
+
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
+
+    <!-- Basic Meta Tags -->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Vedant's personal developer portfolio.">
-    <meta name="author" content="Vedant">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <title>Vedant| Developer Porfolio</title>
+    <!-- SEO Meta Tags -->
+    <title>Ishaan | Developer Portfolio</title>
+
+    <meta name="description"
+          content="Personal portfolio of Ishaan, a Java Full Stack Developer in training. Explore my technical skills, projects and learning journey.">
+
+    <meta name="author" content="Ishaan">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0f172a">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title"
+          content="Ishaan | Developer Portfolio">
+    <meta property="og:description"
+          content="Explore my skills, projects and software development journey.">
+
     <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-<link rel="preconnect"
-      href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
 
-<link rel="preconnect"
-      href="https://fonts.gstatic.com"
-      crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet">
-    <!---CSS File-->
+    <!-- CSS Files -->
     <link rel="stylesheet" href="css/variables.css">
-     <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/animations.css">
@@ -34,76 +54,1283 @@
     <script src="js/animations.js" defer></script>
     <script src="js/projects.js" defer></script>
     <script src="js/contact.js" defer></script>
+
 </head>
+
 <body>
-   <main>
-    <section class="section">
-        <div class="container">
-            <div class="section-header animate-fade-up">
-                <span class="badge">
-                    Developer Portfolio
-                </span>
-                <h1 class="mt-4">
-                    Hi,I'm
-                    <span class="text-gradient">
-                        Vedant
+
+    <!-- Accessibility: Skip Navigation -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- =====================================
+         HEADER AND NAVIGATION
+    ====================================== -->
+
+    <header class="header" id="header">
+
+        <div class="container navbar">
+
+            <!-- Logo -->
+            <a href="#home"
+               class="logo"
+               aria-label="Ishaan portfolio home">
+
+                Ishaan<span class="text-primary">.</span>
+
+            </a>
+
+            <!-- Main Navigation -->
+            <nav class="nav"
+                 id="navigation"
+                 aria-label="Main navigation">
+
+                <ul class="nav-list">
+
+                    <li>
+                        <a href="#home" class="nav-link">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#about" class="nav-link">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#skills" class="nav-link">
+                            Skills
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#projects" class="nav-link">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#experience" class="nav-link">
+                            Experience
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact" class="nav-link">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- Navigation Controls -->
+            <div class="nav-actions">
+
+                <button type="button"
+                        id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Switch to light theme"
+                        disabled>
+
+                    <span aria-hidden="true">☀</span>
+
+                </button>
+
+                <button type="button"
+                        id="menu-toggle"
+                        class="menu-toggle"
+                        aria-label="Open navigation menu"
+                        aria-controls="navigation"
+                        aria-expanded="false"
+                        disabled>
+
+                    <span aria-hidden="true">☰</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main id="main-content" tabindex="-1">
+
+
+        <!-- =================================
+             01. HERO SECTION
+        ================================== -->
+
+        <section id="home"
+                 class="hero section"
+                 aria-labelledby="hero-title">
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <span class="badge hero-badge">
+                        Developer Portfolio
                     </span>
-                </h1>
-                <p class="mt-4">
-                    Aspiring Java Full Stack Developer
-                </p>
-                <div class="flex-center flex-wrap gap-md mt-8">
-                    <a href="#projects"
-                    class="btn btn-primary">
-                   View Projects
-                </a>
-                <a href="#skills"
-                class="btn btn-outline">
-            My Skills
-          </a>
+
+                    <p class="hero-greeting">
+                        Hello, I'm
+                    </p>
+
+                    <h1 id="hero-title"
+                        class="hero-title">
+
+                        <span class="text-gradient">
+                            Ishaan
+                        </span>
+
+                    </h1>
+
+                    <p class="hero-role"
+                       id="typing-text">
+
+                        Java Full Stack Developer in Training
+
+                    </p>
+
+                    <p class="hero-description">
+
+                        I am passionate about building
+                        responsive websites, learning modern
+                        software development and creating
+                        practical digital solutions.
+
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#projects"
+                           class="btn btn-primary">
+
+                            View Projects
+
+                        </a>
+
+                        <a href="#contact"
+                           class="btn btn-outline">
+
+                            Contact Me
+
+                        </a>
+
+                    </div>
+
+                    <div class="hero-socials">
+
+                        <a
+                            href="https://github.com/gvedant430-vedant"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            GitHub
+
+                        </a>
+
+                    </div>
+
                 </div>
-            </div>
-            <div id="skills"class="grid grid-3">
-                <article class="card animate-fade-up delay-100">
-                    <h3 class="card-title">
-                        HTML5
-                    </h3>
-                    <p class="card-description">
-                        Semantic and accessible web structure.
-                    </p>
-                </article>
 
-                <article class="card aniumate-fade-ip delay-200">
-                    <h3 class="card-title">
-                        CSS3
-                    </h3>
-                    <p class="card-description">
-                        Responsive design and modern styling.
-                    </p>
-                </article>
-                <article class="card animate-fade-up delay-300">
-                    <h3 class="card-title">
-                        JavaScript
-                    </h3>
-                    <p class="card-description">
-                        Interactive web functionality.
-                    </p>
-                </article>
-            </div>
-        </div>
-    </section>
-    <section id="projects"class="section">
-        <div class="container text-center">
-            <h2 class="section-title">
-                My Projects
-            </h2>
+                <!-- Profile Image Placeholder -->
+                <div class="hero-visual">
 
-            <hr class="section-divider">
-            <p>
-                Portfolio projects coming soon.
-            </p>
+                    <div class="profile-image-wrapper">
+
+                        <div class="profile-placeholder"
+                             aria-hidden="true">
+
+                            I
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             02. ABOUT SECTION
+        ================================== -->
+
+        <section id="about"
+                 class="about section"
+                 aria-labelledby="about-title">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <h2 id="about-title"
+                        class="section-title">
+
+                        About Me
+
+                    </h2>
+
+                    <hr class="section-divider">
+
+                    <p class="section-subtitle">
+                        Get to know my development journey.
+                    </p>
+
+                </header>
+
+                <div class="about-content grid grid-2">
+
+                    <article class="card about-intro">
+
+                        <h3 class="card-title">
+                            Who I Am
+                        </h3>
+
+                        <p>
+
+                            I am an aspiring software developer
+                            currently learning Java Full Stack
+                            Development.
+
+                        </p>
+
+                        <p class="mt-4">
+
+                            I enjoy creating responsive websites,
+                            solving programming problems and
+                            improving my technical skills through
+                            practical projects.
+
+                        </p>
+
+                    </article>
+
+                    <article class="card about-goals">
+
+                        <h3 class="card-title">
+                            Career Objectives
+                        </h3>
+
+                        <p>
+
+                            My goal is to become a skilled
+                            full stack developer and build
+                            reliable, user-friendly applications.
+
+                        </p>
+
+                        <p class="mt-4">
+
+                            I am also interested in artificial
+                            intelligence, APIs and business
+                            automation.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             03. EDUCATION SECTION
+        ================================== -->
+
+        <section id="education"
+                 class="education section"
+                 aria-labelledby="education-title">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <h2 id="education-title"
+                        class="section-title">
+
+                        Education
+
+                    </h2>
+
+                    <hr class="section-divider">
+
+                    <p class="section-subtitle">
+                        My academic and technical learning journey.
+                    </p>
+
+                </header>
+
+                <div class="education-timeline">
+
+                    <article class="card education-item">
+
+                        <span class="badge">
+                            Academic Qualification
+                        </span>
+
+                        <h3 class="card-title mt-4">
+
+                            Bachelor of Computer Applications
+
+                        </h3>
+
+                        <p>
+
+                            Computer applications, programming
+                            and software development.
+
+                        </p>
+
+                        <!-- Add verified institution,
+                             dates and qualification details. -->
+
+                    </article>
+
+                    <article class="card education-item mt-4">
+
+                        <span class="badge">
+                            Currently Learning
+                        </span>
+
+                        <h3 class="card-title mt-4">
+
+                            Java Full Stack Development
+
+                        </h3>
+
+                        <p>
+
+                            Frontend development, Java programming,
+                            databases and backend technologies.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             04. TECHNICAL SKILLS
+        ================================== -->
+
+        <section id="skills"
+                 class="skills section"
+                 aria-labelledby="skills-title">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <h2 id="skills-title"
+                        class="section-title">
+
+                        Technical Skills
+
+                    </h2>
+
+                    <hr class="section-divider">
+
+                    <p class="section-subtitle">
+                        Technologies I use and continue to learn.
+                    </p>
+
+                </header>
+
+                <div class="skills-grid grid grid-3">
+
+                    <!-- Frontend -->
+                    <article class="card skill-category">
+
+                        <h3 class="card-title">
+                            Frontend Development
+                        </h3>
+
+                        <ul class="skill-list">
+
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>React JS — Learning</li>
+
+                        </ul>
+
+                    </article>
+
+                    <!-- Backend -->
+                    <article class="card skill-category">
+
+                        <h3 class="card-title">
+                            Backend Development
+                        </h3>
+
+                        <ul class="skill-list">
+
+                            <li>Core Java — Learning</li>
+                            <li>Object-Oriented Programming</li>
+
+                        </ul>
+
+                    </article>
+
+                    <!-- Database -->
+                    <article class="card skill-category">
+
+                        <h3 class="card-title">
+                            Database
+                        </h3>
+
+                        <ul class="skill-list">
+
+                            <li>SQL — Learning</li>
+                            <li>Relational Database Concepts</li>
+
+                        </ul>
+
+                    </article>
+
+                    <!-- Development Tools -->
+                    <article class="card skill-category">
+
+                        <h3 class="card-title">
+                            Development Tools
+                        </h3>
+
+                        <ul class="skill-list">
+
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>Visual Studio Code</li>
+                            <li>Chrome DevTools</li>
+
+                        </ul>
+
+                    </article>
+
+                    <!-- Learning Goals -->
+                    <article class="card skill-category">
+
+                        <h3 class="card-title">
+                            Future Learning Goals
+                        </h3>
+
+                        <ul class="skill-list">
+
+                            <li>Spring Boot</li>
+                            <li>REST APIs</li>
+                            <li>AI Integration</li>
+                            <li>n8n Automation</li>
+
+                        </ul>
+
+                    </article>
+
+                    <!-- Programming -->
+                    <article class="card skill-category">
+
+                        <h3 class="card-title">
+                            Programming Concepts
+                        </h3>
+
+                        <ul class="skill-list">
+
+                            <li>Problem Solving</li>
+                            <li>OOP Concepts</li>
+                            <li>DOM Manipulation</li>
+                            <li>Responsive Web Design</li>
+
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             05. EXPERIENCE SECTION
+        ================================== -->
+
+        <section id="experience"
+                 class="experience section"
+                 aria-labelledby="experience-title">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <h2 id="experience-title"
+                        class="section-title">
+
+                        Experience & Training
+
+                    </h2>
+
+                    <hr class="section-divider">
+
+                    <p class="section-subtitle">
+                        Practical learning and development experience.
+                    </p>
+
+                </header>
+
+                <div class="experience-timeline">
+
+                    <article class="card experience-item">
+
+                        <span class="badge">
+                            Ongoing Training
+                        </span>
+
+                        <h3 class="card-title mt-4">
+
+                            Java Full Stack Development
+
+                        </h3>
+
+                        <ul class="experience-list">
+
+                            <li>
+                                Learning frontend development
+                                using HTML, CSS and JavaScript.
+                            </li>
+
+                            <li>
+                                Practising Java programming
+                                and database concepts.
+                            </li>
+
+                            <li>
+                                Building projects and managing
+                                source code using Git and GitHub.
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             06. PROJECTS SECTION
+        ================================== -->
+
+        <section id="projects"
+                 class="projects section"
+                 aria-labelledby="projects-title">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <h2 id="projects-title"
+                        class="section-title">
+
+                        Featured Projects
+
+                    </h2>
+
+                    <hr class="section-divider">
+
+                    <p class="section-subtitle">
+                        Explore my practical development projects.
+                    </p>
+
+                </header>
+
+                <!-- Project Filters -->
+                <div class="project-filters"
+                     role="group"
+                     aria-label="Filter projects">
+
+                    <button type="button"
+                            class="btn btn-primary filter-btn"
+                            data-filter="all"
+                            aria-pressed="true"
+                            disabled>
+
+                        All
+
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-outline filter-btn"
+                            data-filter="frontend"
+                            aria-pressed="false"
+                            disabled>
+
+                        Frontend
+
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-outline filter-btn"
+                            data-filter="fullstack"
+                            aria-pressed="false"
+                            disabled>
+
+                        Full Stack
+
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-outline filter-btn"
+                            data-filter="automation"
+                            aria-pressed="false"
+                            disabled>
+
+                        Automation
+
+                    </button>
+
+                </div>
+
+                <div class="projects-grid grid grid-3 mt-8">
+
+
+                    <!-- Project 1 -->
+                    <article class="card project-card"
+                             data-category="frontend">
+
+                        <div class="project-image-placeholder"
+                             aria-hidden="true">
+
+                            Portfolio Preview
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="badge">
+                                In Progress
+                            </span>
+
+                            <h3 class="card-title mt-4">
+                                Personal Portfolio
+                            </h3>
+
+                            <p class="card-description">
+
+                                A responsive developer portfolio
+                                featuring projects, technical
+                                skills and professional information.
+
+                            </p>
+
+                            <ul class="project-tech">
+
+                                <li class="badge">HTML</li>
+                                <li class="badge">CSS</li>
+                                <li class="badge">JavaScript</li>
+
+                            </ul>
+
+                            <div class="project-links mt-4">
+
+                                <a
+                                    href="https://github.com/gvedant430-vedant/Personal-portfolio"
+                                    class="btn btn-outline"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    Source Code
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 2 -->
+                    <article class="card project-card"
+                             data-category="frontend">
+
+                        <div class="project-image-placeholder"
+                             aria-hidden="true">
+
+                            Instagram Clone Preview
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="badge">
+                                In Progress
+                            </span>
+
+                            <h3 class="card-title mt-4">
+                                Instagram Clone
+                            </h3>
+
+                            <p class="card-description">
+
+                                A frontend social media interface
+                                inspired by Instagram, built as
+                                a React learning project.
+
+                            </p>
+
+                            <ul class="project-tech">
+
+                                <li class="badge">React</li>
+                                <li class="badge">CSS</li>
+                                <li class="badge">JavaScript</li>
+
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 3 -->
+                    <article class="card project-card"
+                             data-category="fullstack">
+
+                        <div class="project-image-placeholder"
+                             aria-hidden="true">
+
+                            Restaurant System Concept
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="badge">
+                                Planned Project
+                            </span>
+
+                            <h3 class="card-title mt-4">
+
+                                Restaurant QR System
+
+                            </h3>
+
+                            <p class="card-description">
+
+                                A planned digital restaurant
+                                system with QR-based menus
+                                and order management.
+
+                            </p>
+
+                            <ul class="project-tech">
+
+                                <li class="badge">Java</li>
+                                <li class="badge">SQL</li>
+                                <li class="badge">Spring Boot</li>
+
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             07. CERTIFICATIONS SECTION
+        ================================== -->
+
+        <section id="certifications"
+                 class="certifications section"
+                 aria-labelledby="certifications-title">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <h2 id="certifications-title"
+                        class="section-title">
+
+                        Certifications
+
+                    </h2>
+
+                    <hr class="section-divider">
+
+                    <p class="section-subtitle">
+                        Professional courses and achievements.
+                    </p>
+
+                </header>
+
+                <div class="certifications-grid">
+
+                    <article class="card certificate-card">
+
+                        <h3 class="card-title">
+                            Java Full Stack Development
+                        </h3>
+
+                        <span class="badge">
+                            Course In Progress
+                        </span>
+
+                        <p class="mt-4">
+
+                            Certificate details will be added
+                            after course completion.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             08. SERVICES SECTION
+        ================================== -->
+
+        <section id="services"
+                 class="services section"
+                 aria-labelledby="services-title">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <h2 id="services-title"
+                        class="section-title">
+
+                        Development Interests
+
+                    </h2>
+
+                    <hr class="section-divider">
+
+                    <p class="section-subtitle">
+                        Areas in which I am developing expertise.
+                    </p>
+
+                </header>
+
+                <div class="services-grid grid grid-3">
+
+                    <article class="card service-card">
+
+                        <h3 class="card-title">
+                            Website Development
+                        </h3>
+
+                        <p>
+
+                            Building responsive and accessible
+                            websites using modern web technologies.
+
+                        </p>
+
+                    </article>
+
+                    <article class="card service-card">
+
+                        <h3 class="card-title">
+                            Frontend Development
+                        </h3>
+
+                        <p>
+
+                            Creating interactive interfaces
+                            using HTML, CSS and JavaScript.
+
+                        </p>
+
+                    </article>
+
+                    <article class="card service-card">
+
+                        <h3 class="card-title">
+                            Full Stack & Automation
+                        </h3>
+
+                        <p>
+
+                            Developing skills in backend systems,
+                            APIs and business automation.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             09. RESUME SECTION
+        ================================== -->
+
+        <section id="resume"
+                 class="resume section"
+                 aria-labelledby="resume-title">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <h2 id="resume-title"
+                        class="section-title">
+
+                        My Resume
+
+                    </h2>
+
+                    <hr class="section-divider">
+
+                </header>
+
+                <div class="card resume-card text-center">
+
+                    <h3 class="card-title">
+                        Professional Resume
+                    </h3>
+
+                    <p>
+
+                        My resume will include academic
+                        qualifications, technical skills
+                        and development projects.
+
+                    </p>
+
+                    <button type="button"
+                            class="btn btn-primary mt-4"
+                            disabled>
+
+                        Resume Coming Soon
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             10. CONTACT SECTION
+        ================================== -->
+
+        <section id="contact"
+                 class="contact section"
+                 aria-labelledby="contact-title">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <h2 id="contact-title"
+                        class="section-title">
+
+                        Contact Me
+
+                    </h2>
+
+                    <hr class="section-divider">
+
+                    <p class="section-subtitle">
+
+                        Connect with me for professional
+                        opportunities and collaborations.
+
+                    </p>
+
+                </header>
+
+                <div class="contact-grid grid grid-2">
+
+                    <!-- Contact Information -->
+                    <div class="card contact-info">
+
+                        <h3 class="card-title">
+                            Let's Connect
+                        </h3>
+
+                        <p>
+
+                            Explore my projects and development
+                            activity through GitHub.
+
+                        </p>
+
+                        <div class="contact-socials mt-4">
+
+                            <a
+                                href="https://github.com/gvedant430-vedant"
+                                class="btn btn-outline"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                GitHub Profile
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="card contact-form-wrapper">
+
+                        <h3 class="card-title">
+                            Send a Message
+                        </h3>
+
+                        <form id="contact-form">
+
+                            <div class="form-group">
+
+                                <label for="name"
+                                       class="form-label">
+
+                                    Your Name
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    class="form-input"
+                                    placeholder="Enter your name"
+                                    autocomplete="name"
+                                    required
+                                    maxlength="100">
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="email"
+                                       class="form-label">
+
+                                    Email Address
+
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    class="form-input"
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                    required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="subject"
+                                       class="form-label">
+
+                                    Subject
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="subject"
+                                    name="subject"
+                                    class="form-input"
+                                    placeholder="Enter subject"
+                                    required
+                                    maxlength="150">
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="message"
+                                       class="form-label">
+
+                                    Message
+
+                                </label>
+
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    class="form-textarea"
+                                    placeholder="Write your message"
+                                    rows="6"
+                                    required
+                                    maxlength="2000"></textarea>
+
+                            </div>
+
+                            <button type="submit"
+                                    class="btn btn-primary"
+                                    disabled>
+
+                                Send Message
+
+                            </button>
+
+                            <p id="form-status"
+                               class="text-muted mt-4"
+                               role="status"
+                               aria-live="polite">
+
+                                Contact form functionality
+                                is coming soon.
+
+                            </p>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer" id="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <a href="#home" class="logo">
+
+                        Ishaan<span class="text-primary">.</span>
+
+                    </a>
+
+                    <p>
+
+                        Learning, building and growing
+                        as a software developer.
+
+                    </p>
+
+                </div>
+
+                <nav class="footer-navigation"
+                     aria-label="Footer navigation">
+
+                    <ul class="footer-links">
+
+                        <li><a href="#home">Home</a></li>
+
+                        <li><a href="#about">About</a></li>
+
+                        <li><a href="#skills">Skills</a></li>
+
+                        <li><a href="#projects">Projects</a></li>
+
+                        <li><a href="#contact">Contact</a></li>
+
+                    </ul>
+
+                </nav>
+
+                <div class="footer-socials">
+
+                    <a
+                        href="https://github.com/gvedant430-vedant"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    &copy; <span id="current-year">2026</span>
+                    Ishaan. All rights reserved.
+
+                </p>
+
+                <p>
+
+                    Built with HTML, CSS and JavaScript.
+
+                </p>
+
+            </div>
+
         </div>
-    </section>
-   </main>
+
+    </footer>
+
+
+    <!-- Back to Top -->
+    <a href="#home"
+       id="back-to-top"
+       class="back-to-top"
+       aria-label="Back to top">
+
+        <span aria-hidden="true">↑</span>
+
+    </a>
+
 </body>
+
 </html>
