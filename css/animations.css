@@ -439,3 +439,68 @@
     }
 
 }
+
+
+
+
+/* ========================================
+   SKILLS SECTION ANIMATIONS
+======================================== */
+
+
+/* Staggered Skill Category Reveal */
+
+.skills-grid > .reveal:nth-child(2) {
+
+    transition-delay: 100ms;
+}
+
+
+.skills-grid > .reveal:nth-child(3) {
+
+    transition-delay: 200ms;
+}
+
+
+.skills-grid > .reveal:nth-child(4) {
+
+    transition-delay: 100ms;
+}
+
+
+.skills-grid > .reveal:nth-child(5) {
+
+    transition-delay: 200ms;
+}
+
+
+.skills-grid > .reveal:nth-child(6) {
+
+    transition-delay: 300ms;
+}
+
+
+/* ========================================
+   SKILLS REDUCED MOTION SUPPORT
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .skill-category,
+    .skill-category-icon,
+    .skill-item {
+
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+
+    .skill-category:hover,
+    .skill-category:hover .skill-category-icon,
+    .skill-item:hover {
+
+        transform: none;
+    }
+
+}
