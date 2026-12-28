@@ -130,3 +130,107 @@
 .delay-500 {
     animation-delay: 500ms;
 }
+
+
+
+/* ========================================
+   HERO ANIMATIONS
+======================================== */
+
+
+/* Rotating Profile Border */
+
+@keyframes profileSpin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* Floating Technology Badges */
+
+@keyframes techFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+
+/* Typing Cursor Blink */
+
+@keyframes cursorBlink {
+
+    0%,
+    49% {
+        opacity: 1;
+    }
+
+    50%,
+    100% {
+        opacity: 0;
+    }
+
+}
+
+
+/* Scroll Indicator Animation */
+
+@keyframes scrollBounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(6px);
+    }
+
+}
+
+
+/* ========================================
+   HERO REDUCED MOTION SUPPORT
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .profile-ring,
+    .tech-badge,
+    .typing-cursor,
+    .scroll-indicator svg {
+
+        animation: none !important;
+
+    }
+
+    .profile-stage,
+    .profile-stage:hover {
+
+        transform: none;
+
+        transition: none;
+
+    }
+
+    .hero-btn:hover svg,
+    .social-link:hover {
+
+        transform: none;
+
+    }
+
+}
