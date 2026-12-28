@@ -507,3 +507,216 @@
     }
 
 }
+
+
+
+/* ========================================
+   RESPONSIVE EDUCATION SECTION
+======================================== */
+
+
+/* Laptop */
+
+@media (max-width: 1024px) {
+
+    .education-card {
+        padding: var(--space-6);
+    }
+
+
+    .milestone-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .education-timeline {
+
+        --timeline-marker-size: 46px;
+
+        --timeline-gap: 20px;
+    }
+
+
+    .education-timeline::before {
+
+        top: 23px;
+
+        bottom: 23px;
+    }
+
+
+    .learning-milestones {
+        margin-top: var(--space-12);
+    }
+
+
+    .milestone-grid {
+        gap: var(--space-4);
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .education-timeline {
+
+        --timeline-marker-size: 36px;
+
+        --timeline-gap: 12px;
+    }
+
+
+    .education-timeline::before {
+
+        top: 18px;
+
+        bottom: 18px;
+    }
+
+
+    .education-marker svg {
+
+        width: 18px;
+
+        height: 18px;
+    }
+
+
+    .education-item {
+        padding-bottom: var(--space-6);
+    }
+
+
+    .education-card {
+        padding: var(--space-4);
+    }
+
+
+    .education-card-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: var(--space-2);
+
+        margin-bottom: var(--space-4);
+    }
+
+
+    .education-category {
+        font-size: 0.65rem;
+    }
+
+
+    .education-degree {
+        font-size: var(--fs-xl);
+    }
+
+
+    .education-institution {
+        font-size: var(--fs-sm);
+    }
+
+
+    .education-description {
+        font-size: var(--fs-sm);
+    }
+
+
+    .education-tags .badge {
+        font-size: var(--fs-xs);
+    }
+
+
+    .learning-milestones {
+        margin-top: var(--space-10);
+    }
+
+
+    .milestone-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .milestone-card {
+        padding: var(--space-5);
+    }
+
+
+    .education-actions {
+
+        flex-direction: column;
+
+        margin-top: var(--space-8);
+    }
+
+
+    .education-actions .btn {
+
+        width: 100%;
+
+        max-width: 320px;
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 375px) {
+
+    .education-timeline {
+
+        --timeline-marker-size: 30px;
+
+        --timeline-gap: 8px;
+    }
+
+
+    .education-timeline::before {
+
+        top: 15px;
+
+        bottom: 15px;
+    }
+
+
+    .education-marker svg {
+
+        width: 16px;
+
+        height: 16px;
+    }
+
+
+    .education-card {
+        padding: var(--space-3);
+    }
+
+
+    .education-degree {
+        font-size: var(--fs-lg);
+    }
+
+
+    .education-eyebrow {
+        font-size: var(--fs-xs);
+    }
+
+
+    .milestone-card {
+        padding: var(--space-4);
+    }
+
+}

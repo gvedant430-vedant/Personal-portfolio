@@ -335,3 +335,107 @@
     }
 
 }
+
+
+
+/* ========================================
+   EDUCATION ANIMATIONS
+======================================== */
+
+
+/* Timeline Staggered Reveal */
+
+.education-timeline
+> .reveal:nth-child(2) {
+
+    transition-delay: 100ms;
+}
+
+
+.education-timeline
+> .reveal:nth-child(3) {
+
+    transition-delay: 200ms;
+}
+
+
+/* Milestone Staggered Reveal */
+
+.milestone-grid
+> .reveal:nth-child(2) {
+
+    transition-delay: 100ms;
+}
+
+
+.milestone-grid
+> .reveal:nth-child(3) {
+
+    transition-delay: 200ms;
+}
+
+
+.milestone-grid
+> .reveal:nth-child(4) {
+
+    transition-delay: 300ms;
+}
+
+
+/* Current Learning Marker Animation */
+
+@keyframes educationMarkerPulse {
+
+    0%,
+    100% {
+
+        box-shadow:
+            0 0 0 0
+            rgba(129, 140, 248, 0.25);
+    }
+
+    50% {
+
+        box-shadow:
+            0 0 0 8px
+            rgba(129, 140, 248, 0);
+    }
+
+}
+
+
+.education-item.is-visible
+.marker-current {
+
+    animation:
+        educationMarkerPulse
+        2s ease-in-out 2;
+}
+
+
+/* ========================================
+   EDUCATION REDUCED MOTION SUPPORT
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .education-marker,
+    .education-card,
+    .milestone-card,
+    .education-tags .badge {
+
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+
+    .education-card:hover,
+    .milestone-card:hover,
+    .education-item:hover
+    .education-marker {
+
+        transform: none;
+    }
+
+}
