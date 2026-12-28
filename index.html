@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,18 @@
     <meta name="author" content="Vedant">
 
     <title>Vedant| Developer Porfolio</title>
+    <!-- Google Fonts -->
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet">
+    <!---CSS File-->
     <link rel="stylesheet" href="css/variables.css">
      <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/style.css">
@@ -24,7 +36,74 @@
     <script src="js/contact.js" defer></script>
 </head>
 <body>
-    <h1>Welcome to My Portfolio</h1>
-    <p>Java Full Stack Developer.</p>
+   <main>
+    <section class="section">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <span class="badge">
+                    Developer Portfolio
+                </span>
+                <h1 class="mt-4">
+                    Hi,I'm
+                    <span class="text-gradient">
+                        Vedant
+                    </span>
+                </h1>
+                <p class="mt-4">
+                    Aspiring Java Full Stack Developer
+                </p>
+                <div class="flex-center flex-wrap gap-md mt-8">
+                    <a href="#projects"
+                    class="btn btn-primary">
+                   View Projects
+                </a>
+                <a href="#skills"
+                class="btn btn-outline">
+            My Skills
+          </a>
+                </div>
+            </div>
+            <div id="skills"class="grid grid-3">
+                <article class="card animate-fade-up delay-100">
+                    <h3 class="card-title">
+                        HTML5
+                    </h3>
+                    <p class="card-description">
+                        Semantic and accessible web structure.
+                    </p>
+                </article>
+
+                <article class="card aniumate-fade-ip delay-200">
+                    <h3 class="card-title">
+                        CSS3
+                    </h3>
+                    <p class="card-description">
+                        Responsive design and modern styling.
+                    </p>
+                </article>
+                <article class="card animate-fade-up delay-300">
+                    <h3 class="card-title">
+                        JavaScript
+                    </h3>
+                    <p class="card-description">
+                        Interactive web functionality.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="projects"class="section">
+        <div class="container text-center">
+            <h2 class="section-title">
+                My Projects
+            </h2>
+
+            <hr class="section-divider">
+            <p>
+                Portfolio projects coming soon.
+            </p>
+        </div>
+    </section>
+   </main>
 </body>
 </html>

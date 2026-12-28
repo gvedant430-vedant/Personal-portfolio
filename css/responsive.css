@@ -1,0 +1,84 @@
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+/* Large Desktop */
+
+@media (min-width: 1440px) {
+    :root {
+        --container-width: 1280px;
+    }
+}
+
+/* Laptop */
+
+@media (max-width: 1024px) {
+    :root {
+        --fs-5xl: 3rem;
+        --fs-4xl: 2.25rem;
+        --section-padding: 80px;
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    :root {
+        --fs-5xl: 2.5rem;
+        --fs-4xl: 2rem;
+        --section-padding: 60px;
+        --navbar-height: 70px;
+    }
+
+    .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-header {
+        margin-bottom: var(--space-8);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    :root {
+        --fs-5xl: 2rem;
+        --fs-4xl: 1.75rem;
+        --fs-2xl: 1.25rem;
+        --section-padding: 50px;
+        --navbar-height: 64px;
+    }
+
+    .container {
+        width: calc(100% - 1.5rem);
+    }
+
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: var(--space-4);
+    }
+
+    .btn {
+        padding: var(--space-3) var(--space-4);
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 375px) {
+    :root {
+        --fs-5xl: 1.75rem;
+        --fs-4xl: 1.5rem;
+    }
+}
