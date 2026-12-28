@@ -14,8 +14,7 @@
 
         pdf: "assets/documents/vedant-resume.pdf",
 
-        preview: "assets/images/resume/resume-preview.webp",
-
+          preview: "assets/images/resume/resume-preview.png",
         downloadName: "Vedant-Gupta-Resume.pdf"
 
     };
