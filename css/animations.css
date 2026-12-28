@@ -1088,3 +1088,111 @@
     }
 
 }
+
+/* ========================================
+   PROFESSIONAL FOOTER ANIMATIONS
+======================================== */
+
+
+/* GRADIENT ANIMATION */
+
+@keyframes footerGradientMove {
+
+    from {
+        background-position: 0% 50%;
+    }
+
+    to {
+        background-position: 100% 50%;
+    }
+
+}
+
+
+.footer-gradient {
+    animation:
+        footerGradientMove
+        3s ease-in-out 1 both;
+}
+
+
+/* STAGGERED SCROLL REVEAL */
+
+.footer-content >
+.reveal.reveal-pending:nth-child(2) {
+
+    transition-delay: 100ms;
+
+}
+
+
+.footer-content >
+.reveal.reveal-pending:nth-child(3) {
+
+    transition-delay: 200ms;
+
+}
+
+
+.footer-content >
+.reveal.reveal-pending:nth-child(4) {
+
+    transition-delay: 300ms;
+
+}
+
+
+/* KEYBOARD FOCUS VISIBILITY */
+
+.footer .reveal:focus-within {
+    opacity: 1;
+
+    translate: 0 0;
+
+    transition-delay: 0ms;
+}
+
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .footer-gradient,
+    .footer .reveal,
+    .footer .reveal.reveal-pending,
+    .footer-social-link,
+    .footer-links a,
+    .footer-technologies li,
+    .footer-contact-btn,
+    .footer-contact-btn svg,
+    .back-to-top {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+
+    .footer .reveal {
+
+        opacity: 1;
+
+        translate: 0 0;
+
+    }
+
+
+    .footer-social-link:hover,
+    .footer-links a:hover,
+    .footer-technologies li:hover,
+    .footer-contact-btn:hover svg,
+    .back-to-top:hover {
+
+        transform: none;
+
+    }
+
+}
