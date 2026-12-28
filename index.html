@@ -59,7 +59,7 @@
     <script src="js/projects.js" defer></script>
     <script src="js/contact.js" defer></script>
     <script src="js/certifications.js" defer></script>
-
+    <script src="js/resume.js" defer></script>
 </head>
 
 <body>
@@ -5175,53 +5175,531 @@
              09. RESUME SECTION
         ================================== -->
 
-        <section id="resume"
-                 class="resume section"
-                 aria-labelledby="resume-title">
+<!-- =====================================
+     PROFESSIONAL RESUME SECTION
+====================================== -->
 
-            <div class="container">
+<section id="resume"
+         class="resume section"
+         aria-labelledby="resume-title">
 
-                <header class="section-header">
+    <div class="container">
 
-                    <h2 id="resume-title"
-                        class="section-title">
+        <!-- SECTION HEADER -->
 
-                        My Resume
+        <div class="section-header reveal">
 
-                    </h2>
+            <span class="resume-eyebrow">
+                My Professional Profile
+            </span>
 
-                    <hr class="section-divider">
+            <h2 id="resume-title" class="section-title">
+                My <span class="text-gradient">Resume</span>
+            </h2>
 
-                </header>
+            <hr class="section-divider">
 
-                <div class="card resume-card text-center">
+            <p class="section-subtitle">
+                Explore my education, professional experience,
+                technical skills and development projects.
+            </p>
 
-                    <h3 class="card-title">
-                        Professional Resume
-                    </h3>
+        </div>
+
+        <div class="resume-grid">
+
+            <!-- RESUME PREVIEW CARD -->
+
+            <article class="card resume-preview-card reveal">
+
+                <div class="resume-preview-header">
+
+                    <span class="resume-file-type">PDF Resume</span>
+
+                    <span id="resume-file-status"
+                          class="resume-file-status"
+                          role="status">
+                        Preview Pending
+                    </span>
+
+                </div>
+
+                <div class="resume-document">
+
+                    <!-- FALLBACK PREVIEW -->
+
+                    <div id="resume-placeholder"
+                         class="resume-placeholder">
+
+                        <svg width="64"
+                             height="64"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16
+                                     a2 2 0 0 0 2 2h12
+                                     a2 2 0 0 0 2-2V8z"/>
+
+                            <path d="M14 2v6h6"/>
+                            <path d="M8 13h8M8 17h8"/>
+
+                        </svg>
+
+                        <h3>Vedant Gupta</h3>
+
+                        <p>Frontend Developer</p>
+
+                        <span>Professional Resume</span>
+
+                    </div>
+
+                    <!-- ACTUAL RESUME IMAGE -->
+
+                    <img id="resume-preview-image"
+                         class="resume-preview-image"
+                         alt="Preview of Vedant Gupta's public resume"
+                         width="794"
+                         height="1123"
+                         loading="lazy"
+                         decoding="async"
+                         hidden>
+
+                </div>
+
+                <div class="resume-preview-footer">
 
                     <p>
-
-                        My resume will include academic
-                        qualifications, technical skills
-                        and development projects.
-
+                        Professional resume covering education,
+                        experience, skills and projects.
                     </p>
 
+                </div>
+
+            </article>
+
+
+            <!-- RESUME INFORMATION -->
+
+            <article class="card resume-info-card reveal">
+
+                <span class="resume-profile-label">
+                    Professional Profile
+                </span>
+
+                <h3 class="resume-name">
+                    Vedant Gupta
+                </h3>
+
+                <p class="resume-role">
+                    Frontend Developer
+                </p>
+
+                <p class="resume-summary">
+                    BCA graduate with internship experience
+                    in the System Engineering team at
+                    OneXtel Limited and practical experience
+                    building frontend development projects.
+                    Currently expanding my knowledge of
+                    Java Full Stack Development.
+                </p>
+
+
+                <!-- RESUME HIGHLIGHTS -->
+
+                <div class="resume-highlights">
+
+                    <!-- EDUCATION -->
+
+                    <div class="resume-highlight">
+
+                        <div class="resume-highlight-icon"
+                             aria-hidden="true">
+
+                            <svg width="24" height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <path d="m2 10 10-5 10 5-10 5z"/>
+                                <path d="M6 12v5c4 3 8 3 12 0v-5"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div>
+
+                            <h4>Education</h4>
+
+                            <p>
+                                Bachelor of Computer Applications
+                            </p>
+
+                            <span>2023 – 2026</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EXPERIENCE -->
+
+                    <div class="resume-highlight">
+
+                        <div class="resume-highlight-icon"
+                             aria-hidden="true">
+
+                            <svg width="24" height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7">
+
+                                <rect x="3" y="7"
+                                      width="18" height="14"
+                                      rx="2"/>
+
+                                <path d="M8 7V3h8v4M3 13h18"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div>
+
+                            <h4>Professional Experience</h4>
+
+                            <p>System Engineering Intern</p>
+
+                            <span>
+                                OneXtel Limited | June – August 2026
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TECHNICAL SKILLS -->
+
+                    <div class="resume-highlight">
+
+                        <div class="resume-highlight-icon"
+                             aria-hidden="true">
+
+                            <svg width="24" height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round">
+
+                                <path d="m8 6-6 6 6 6"/>
+                                <path d="m16 6 6 6-6 6"/>
+                                <path d="m14 4-4 16"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div>
+
+                            <h4>Technical Skills</h4>
+
+                            <p>HTML, CSS, JavaScript, React</p>
+
+                            <span>
+                                Java, SQL, Git and GitHub
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PROJECTS -->
+
+                    <div class="resume-highlight">
+
+                        <div class="resume-highlight-icon"
+                             aria-hidden="true">
+
+                            <svg width="24" height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linejoin="round">
+
+                                <path d="M3 5h7l2 3h9v12H3z"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div>
+
+                            <h4>Development Projects</h4>
+
+                            <p>SMS Dashboard and Instagram Clone</p>
+
+                            <span>
+                                Frontend interfaces and responsive design
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CERTIFICATIONS -->
+
+                    <div class="resume-highlight">
+
+                        <div class="resume-highlight-icon"
+                             aria-hidden="true">
+
+                            <svg width="24" height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7">
+
+                                <circle cx="12" cy="8" r="5"/>
+
+                                <path d="m8 12-2 9 6-3 6 3-2-9"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div>
+
+                            <h4>Certifications</h4>
+
+                            <p>Java Programming and Artificial Intelligence</p>
+
+                            <a href="#certifications"
+                               class="resume-text-link">
+                                Explore Credentials
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TECHNOLOGY BADGES -->
+
+                <ul class="resume-technologies"
+                    aria-label="Technical skills">
+
+                    <li class="badge">
+                        <i class="devicon-html5-plain colored"
+                           aria-hidden="true"></i>
+                        HTML5
+                    </li>
+
+                    <li class="badge">
+                        <i class="devicon-css3-plain colored"
+                           aria-hidden="true"></i>
+                        CSS3
+                    </li>
+
+                    <li class="badge">
+                        <i class="devicon-javascript-plain colored"
+                           aria-hidden="true"></i>
+                        JavaScript
+                    </li>
+
+                    <li class="badge">
+                        <i class="devicon-react-original colored"
+                           aria-hidden="true"></i>
+                        React
+                    </li>
+
+                    <li class="badge">
+                        <i class="devicon-java-plain colored"
+                           aria-hidden="true"></i>
+                        Java
+                    </li>
+
+                    <li class="badge">SQL</li>
+
+                    <li class="badge">
+                        <i class="devicon-git-plain colored"
+                           aria-hidden="true"></i>
+                        Git
+                    </li>
+
+                </ul>
+
+
+                <!-- RESUME ACTIONS -->
+
+                <div class="resume-actions">
+
                     <button type="button"
-                            class="btn btn-primary mt-4"
+                            id="resume-download"
+                            class="btn btn-primary"
                             disabled>
 
-                        Resume Coming Soon
+                        <svg width="20" height="20"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             aria-hidden="true">
+
+                            <path d="M12 3v12m-5-5 5 5 5-5"/>
+                            <path d="M4 16v5h16v-5"/>
+
+                        </svg>
+
+                        Download Resume
+
+                    </button>
+
+                    <button type="button"
+                            id="resume-view"
+                            class="btn btn-outline"
+                            aria-haspopup="dialog"
+                            aria-controls="resume-dialog"
+                            disabled>
+
+                        <svg width="20" height="20"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="2"
+                             aria-hidden="true">
+
+                            <path d="M2 12s4-7 10-7 10 7 10 7
+                                     -4 7-10 7-10-7-10-7z"/>
+
+                            <circle cx="12" cy="12" r="3"/>
+
+                        </svg>
+
+                        View Resume
 
                     </button>
 
                 </div>
 
+                <p id="resume-availability"
+                   class="resume-availability"
+                   role="status">
+
+                    Public resume file will be available soon.
+
+                </p>
+
+            </article>
+
+        </div>
+
+
+        <!-- CONTACT CTA -->
+
+        <div class="card resume-cta reveal">
+
+            <div>
+
+                <h3>Interested in working together?</h3>
+
+                <p>
+                    Explore suitable development projects,
+                    internships and collaboration opportunities.
+                </p>
+
             </div>
 
-        </section>
+            <a href="#contact" class="btn btn-primary">
+                Contact Me
+                <span aria-hidden="true">→</span>
+            </a>
 
+        </div>
+
+    </div>
+
+
+    <!-- RESUME PREVIEW DIALOG -->
+
+    <dialog id="resume-dialog"
+            class="resume-dialog"
+            aria-labelledby="resume-dialog-title">
+
+        <div class="resume-dialog-header">
+
+            <h2 id="resume-dialog-title">
+                Professional Resume
+            </h2>
+
+            <button type="button"
+                    id="resume-dialog-close"
+                    class="resume-dialog-close"
+                    aria-label="Close resume preview"
+                    autofocus>
+                &times;
+            </button>
+
+        </div>
+
+        <div class="resume-dialog-body">
+
+            <iframe id="resume-pdf-frame"
+                    class="resume-pdf-frame"
+                    title="Vedant Gupta's public resume PDF"
+                    hidden>
+            </iframe>
+
+            <img id="resume-dialog-image"
+                 class="resume-dialog-image"
+                 alt="Vedant Gupta's public resume"
+                 hidden>
+
+            <p id="resume-dialog-message">
+                If the PDF preview does not display,
+                use the Open PDF button below.
+            </p>
+
+        </div>
+
+        <div class="resume-dialog-footer">
+
+            <a id="resume-open-pdf"
+               class="btn btn-outline"
+               target="_blank"
+               rel="noopener noreferrer"
+               hidden>
+                Open PDF
+            </a>
+
+            <a id="resume-dialog-download"
+               class="btn btn-primary"
+               download="Vedant-Gupta-Resume.pdf"
+               hidden>
+                Download PDF
+            </a>
+
+        </div>
+
+    </dialog>
+
+</section>
 
         <!-- =================================
              10. CONTACT SECTION

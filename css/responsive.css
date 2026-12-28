@@ -1539,3 +1539,173 @@
     }
 
 }
+
+/* ========================================
+   RESPONSIVE RESUME SECTION
+======================================== */
+
+
+/* LAPTOP */
+
+@media (max-width: 1024px) {
+
+    .resume-grid {
+        gap: var(--space-6);
+    }
+
+    .resume-preview-card,
+    .resume-info-card {
+        padding: var(--space-5);
+    }
+
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .resume-grid {
+        grid-template-columns: 1fr;
+
+        max-width: 750px;
+        margin-inline: auto;
+    }
+
+    .resume-preview-card {
+        width: 100%;
+        max-width: 500px;
+
+        margin-inline: auto;
+    }
+
+    .resume-cta {
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .resume-grid >
+    .reveal.reveal-pending:nth-child(2) {
+        transition-delay: 0ms;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .resume-grid {
+        gap: var(--space-5);
+    }
+
+    .resume-preview-card,
+    .resume-info-card {
+        padding: var(--space-4);
+    }
+
+    .resume-highlight {
+        grid-template-columns:
+            40px minmax(0, 1fr);
+
+        gap: var(--space-3);
+
+        padding: var(--space-3);
+    }
+
+    .resume-highlight-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .resume-highlight-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .resume-role {
+        font-size: var(--fs-base);
+    }
+
+    .resume-actions {
+        flex-direction: column;
+    }
+
+    .resume-actions .btn {
+        flex: auto;
+
+        width: 100%;
+    }
+
+    .resume-cta {
+        margin-top: var(--space-8);
+
+        padding: var(--space-5);
+    }
+
+    .resume-cta h3 {
+        font-size: var(--fs-xl);
+    }
+
+    .resume-cta .btn {
+        width: 100%;
+    }
+
+    .resume-dialog {
+        width: calc(100% - 1rem);
+    }
+
+    .resume-dialog-header,
+    .resume-dialog-body,
+    .resume-dialog-footer {
+        padding: var(--space-4);
+    }
+
+    .resume-dialog-header h2 {
+        font-size: var(--fs-lg);
+    }
+
+    .resume-dialog-footer {
+        flex-direction: column;
+    }
+
+    .resume-dialog-footer .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 375px) {
+
+    .resume-eyebrow {
+        font-size: var(--fs-xs);
+    }
+
+    .resume-highlight {
+        grid-template-columns:
+            34px minmax(0, 1fr);
+
+        gap: var(--space-2);
+    }
+
+    .resume-highlight-icon {
+        width: 34px;
+        height: 34px;
+    }
+
+    .resume-placeholder h3 {
+        font-size: var(--fs-xl);
+    }
+
+    .resume-technologies .badge {
+        padding: 5px 8px;
+    }
+
+}
