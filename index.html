@@ -60,7 +60,7 @@
     <script src="js/contact.js" defer></script>
     <script src="js/certifications.js" defer></script>
     <script src="js/resume.js" defer></script>
-    <script src="js/theme.js" defer></script>
+  
 </head>
 
 <body>
@@ -160,7 +160,32 @@
             </ul>
 
         </nav>
+<div class="theme-controls">
 
+    <button type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Switch to light theme"
+            title="Switch to light theme">
+
+        <span class="theme-icon-wrapper"
+              aria-hidden="true">
+
+            <span class="theme-icon theme-icon-sun">
+                ☀
+            </span>
+
+
+        </span>
+
+    </button>
+
+    <span id="theme-status"
+          class="sr-only"
+          role="status"
+          aria-live="polite"></span>
+
+</div>
 
         <!-- NAVIGATION ACTIONS -->
 
