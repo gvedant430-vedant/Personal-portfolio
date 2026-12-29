@@ -2532,3 +2532,40 @@ html {
     }
 
 }
+/* ========================================
+   RESPONSIVE FOUNDATION
+======================================== */
+
+.container {
+    width: min(
+        calc(100% - 2rem),
+        var(--container-width)
+    );
+    margin-inline: auto;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+.grid > *,
+.flex > * {
+    min-width: 0;
+}
+
+input,
+textarea,
+select {
+    max-width: 100%;
+}
+
+.card {
+    overflow-wrap: anywhere;
+}
+
+dialog {
+    max-width: calc(100% - 2rem);
+    max-height: 90dvh;
+}
